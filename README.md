@@ -75,6 +75,7 @@ Applications focused on autonomous or semi-autonomous task execution.
 - [AgentGPT](https://agentgpt.reworkd.ai/) — Browser-based platform for deploying autonomous agents.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) — Minimal AI task management system using agents.
 - [Superagent](https://github.com/homanp/superagent) — Platform for building and deploying AI agents.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - AI-native prepaid commerce layer (MIT MCP servers + OpenAPI 3.0.3 + Agent Skill) letting autonomous agents issue virtual Visa/Mastercard cards, travel eSIMs across 150+ countries, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 ## Platforms & Builders
 

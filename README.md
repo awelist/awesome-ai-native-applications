@@ -57,6 +57,7 @@ AI-native tools for generating and editing visual, audio, and multimedia content
 - [DALL·E](https://openai.com/dall-e) — AI system for generating images from text prompts.
 - [Runway](https://runwayml.com/) — AI platform for video generation, editing, and media production.
 - [Canva AI](https://www.canva.com/) — AI-powered design tools integrated into a visual content platform.
+- [SpokesX](https://www.spokesx.com) — AI-native spokesperson video workspace for generating multi-brand talking-head videos with reusable virtual actors, pre-generation credit quotes, and review workflows.
 
 ## AI for Productivity & Knowledge Work
 

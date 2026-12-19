@@ -75,6 +75,7 @@ Applications focused on autonomous or semi-autonomous task execution.
 - [AgentGPT](https://agentgpt.reworkd.ai/) — Browser-based platform for deploying autonomous agents.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) — Minimal AI task management system using agents.
 - [Superagent](https://github.com/homanp/superagent) — Platform for building and deploying AI agents.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational QA with human oversight.
 
 ## Platforms & Builders
 

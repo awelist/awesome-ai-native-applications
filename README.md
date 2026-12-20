@@ -66,6 +66,7 @@ AI-native tools designed to support thinking, organization, and decision-making.
 - [Tana](https://tana.inc/) — AI-native knowledge graph and note-taking system.
 - [Taskade](https://www.taskade.com/) — AI-driven productivity platform combining tasks, notes, and agents.
 - [Coda AI](https://coda.io/product/ai) — AI-powered documents and workflows platform.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## AI Assistants & Agents
 

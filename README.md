@@ -75,6 +75,7 @@ Applications focused on autonomous or semi-autonomous task execution.
 - [AgentGPT](https://agentgpt.reworkd.ai/) — Browser-based platform for deploying autonomous agents.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) — Minimal AI task management system using agents.
 - [Superagent](https://github.com/homanp/superagent) — Platform for building and deploying AI agents.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth read-only Health MCP server (12 MCP tools, 60 validated clinical calculators, 52 health quizzes, 134,700+ Vietnam medical & BHYT facilities) and 5 CC-BY-4.0 Agent Skills across 15 languages (Zero-PHI, educational reference only).
 
 ## Platforms & Builders
 

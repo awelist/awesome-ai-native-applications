@@ -75,6 +75,7 @@ Applications focused on autonomous or semi-autonomous task execution.
 - [AgentGPT](https://agentgpt.reworkd.ai/) — Browser-based platform for deploying autonomous agents.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) — Minimal AI task management system using agents.
 - [Superagent](https://github.com/homanp/superagent) — Platform for building and deploying AI agents.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) – Free live crypto news wire ranked by market impact with search, topic pages, RSS, a daily AI digest, trading Signals, and a keyless MCP server ([docs](https://www.mooncatcherwire.com/agents/)).
 
 ## Platforms & Builders
 

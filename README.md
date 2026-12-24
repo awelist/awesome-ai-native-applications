@@ -29,6 +29,7 @@ AI-native applications designed around conversational, generative, or agent-base
 - [Claude](https://www.anthropic.com/claude) — AI assistant focused on long-form reasoning, analysis, and writing.
 - [Perplexity](https://www.perplexity.ai/) — AI-native search and answer engine combining retrieval and generation.
 - [Pi](https://pi.ai/) — Personal AI focused on conversational interaction and emotional intelligence.
+- [PTALK](https://en.ptalkai.com/) — Voice-first AI hardware platform and multilingual consumer smart devices built around natural spoken interaction.
 
 ## AI for Writing & Content
 

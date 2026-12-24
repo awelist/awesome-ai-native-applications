@@ -75,6 +75,7 @@ Applications focused on autonomous or semi-autonomous task execution.
 - [AgentGPT](https://agentgpt.reworkd.ai/) — Browser-based platform for deploying autonomous agents.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) — Minimal AI task management system using agents.
 - [Superagent](https://github.com/homanp/superagent) — Platform for building and deploying AI agents.
+- [Autotouch AI](https://www.autotouch.ai/) — AI-first B2B sales engagement platform with Research Tables, 5-provider contact enrichment, multichannel email/LinkedIn/parallel dialer sequences with human-in-the-loop approval, 2-way Attio & HubSpot sync, and Connected Apps MCP.
 
 ## Platforms & Builders
 

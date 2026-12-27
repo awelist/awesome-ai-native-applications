@@ -38,6 +38,7 @@ Applications where AI is the primary interface for creating and refining written
 - [Copy.ai](https://www.copy.ai/) — AI writing tool for marketing copy, emails, and workflows.
 - [Writesonic](https://writesonic.com/) — AI platform for content generation and SEO-focused writing.
 - [Notion AI](https://www.notion.so/product/ai) — Integrated AI writing and editing within a knowledge workspace.
+- [Sofia](https://www.sofia-post.com/en) — Draft and edit social media captions from photos shared in WhatsApp.
 - [Sudowrite](https://www.sudowrite.com/) — AI writing assistant for creative and narrative content.
 
 ## AI for Coding & Development

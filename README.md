@@ -1,11 +1,10 @@
-# Awesome AI Native Applications [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome AI Native Applications [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
+[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
+[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
+[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
 [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
+[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
 [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of AI-native applications — products and systems built with AI at their core, where the primary interface, logic, or experience is driven by AI rather than traditional software patterns.
@@ -97,10 +96,10 @@ Concepts and emerging patterns shaping AI-native applications.
 
 ## Related Awesome Lists
 
-- [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — General tools, frameworks, and resources for artificial intelligence.
-- [Awesome AI Agents](https://github.com/brandonhimpfen/awesome-ai-agents) — Frameworks and tools for building autonomous AI agents.
-- [Awesome AI Coding Agents](https://github.com/brandonhimpfen/awesome-ai-coding-agents) — AI systems for autonomous software development tasks.
-- [Awesome Prompt Engineering](https://github.com/brandonhimpfen/awesome-prompt-engineering) — Techniques and tools for designing prompts.
+- [Awesome AI](https://github.com/awelist/awesome-ai) — General tools, frameworks, and resources for artificial intelligence.
+- [Awesome AI Agents](https://github.com/awelist/awesome-ai-agents) — Frameworks and tools for building autonomous AI agents.
+- [Awesome AI Coding Agents](https://github.com/awelist/awesome-ai-coding-agents) — AI systems for autonomous software development tasks.
+- [Awesome Prompt Engineering](https://github.com/awelist/awesome-prompt-engineering) — Techniques and tools for designing prompts.
   
 ## Contribute
 
@@ -110,6 +109,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
-
-Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)

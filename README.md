@@ -1,24 +1,24 @@
-# Awesome AI Native Applications [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome AI Native Applications
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of AI-native applications — products and systems built with AI at their core, where the primary interface, logic, or experience is driven by AI rather than traditional software patterns.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
 
 - [General AI Applications](#general-ai-applications)
-- [AI for Writing & Content](#ai-for-writing--content)
-- [AI for Coding & Development](#ai-for-coding--development)
-- [AI for Design & Media](#ai-for-design--media)
-- [AI for Productivity & Knowledge Work](#ai-for-productivity--knowledge-work)
-- [AI Assistants & Agents](#ai-assistants--agents)
-- [Platforms & Builders](#platforms--builders)
-- [Design Patterns & Concepts](#design-patterns--concepts)
+- [AI for Writing & Content](#ai-for-writing-content)
+- [AI for Coding & Development](#ai-for-coding-development)
+- [AI for Design & Media](#ai-for-design-media)
+- [AI for Productivity & Knowledge Work](#ai-for-productivity-knowledge-work)
+- [AI Assistants & Agents](#ai-assistants-agents)
+- [Platforms & Builders](#platforms-builders)
+- [Design Patterns & Concepts](#design-patterns-concepts)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of AI-native applications — products and systems built with AI at their core, where the primary interface, logic, or experience is driven by AI rather than traditional software patterns.
 
 ## General AI Applications
 
@@ -100,7 +100,7 @@ Concepts and emerging patterns shaping AI-native applications.
 - [Awesome AI Agents](https://github.com/awelist/awesome-ai-agents) — Frameworks and tools for building autonomous AI agents.
 - [Awesome AI Coding Agents](https://github.com/awelist/awesome-ai-coding-agents) — AI systems for autonomous software development tasks.
 - [Awesome Prompt Engineering](https://github.com/awelist/awesome-prompt-engineering) — Techniques and tools for designing prompts.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
